@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "987704772008",
+    "project_id": "kotapp-c64f8",
+    "storage_bucket": "kotapp-c64f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987704772008:android:444da63fe416ce21d6c99d",
+        "android_client_info": {
+          "package_name": "com.example.food_menu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLFiE1VkrZavsuM1uETmAuYBNuTEF300w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987704772008:android:2118f85a55ed0d97d6c99d",
+        "android_client_info": {
+          "package_name": "com.example.kot_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLFiE1VkrZavsuM1uETmAuYBNuTEF300w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

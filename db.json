@@ -1,0 +1,112 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Mediterranean Pasta Salad",
+      "description": "A refreshing and healthy pasta salad with fresh vegetables and feta cheese.",
+      "image_url": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?q=80&w=2070",
+      "ingredients": [
+        "250g Penne pasta",
+        "1 Cucumber, diced",
+        "200g Cherry tomatoes, halved",
+        "100g Feta cheese, crumbled",
+        "1/2 Red onion, thinly sliced",
+        "Black olives",
+        "Olive oil",
+        "Lemon juice",
+        "Dried oregano",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "Cook pasta according to package instructions. Rinse under cold water and drain.",
+        "In a large bowl, combine cooked pasta, cucumber, tomatoes, feta, onion, and olives.",
+        "In a small jar, whisk together olive oil, lemon juice, oregano, salt, and pepper.",
+        "Pour dressing over the salad and toss well.",
+        "Refrigerate for at least 30 minutes before serving."
+      ],
+      "prep_time": 15,
+      "cook_time": 10,
+      "servings": 4,
+      "difficulty": "easy",
+      "category": "lunch",
+      "calories": 350,
+      "tags": [
+        "vegetarian",
+        "healthy",
+        "mediterranean"
+      ],
+      "rating": 4.5,
+      "review_count": 28
+    },
+    {
+      "id": "2",
+      "title": "Grilled Lemon Herb Salmon",
+      "description": "Perfectly grilled salmon infused with fresh lemon and garden herbs.",
+      "image_url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=1974",
+      "ingredients": [
+        "2 Salmon fillets",
+        "2 tbsp Olive oil",
+        "1 Lemon, sliced",
+        "2 cloves Garlic, minced",
+        "Fresh dill and parsley",
+        "Salt and black pepper"
+      ],
+      "instructions": [
+        "Preheat grill to medium-high heat.",
+        "Brush salmon fillets with olive oil and garlic.",
+        "Season with salt, pepper, and fresh herbs.",
+        "Place lemon slices on top of each fillet.",
+        "Grill for 5-6 minutes per side or until cooked through.",
+        "Serve with roasted vegetables or a side salad."
+      ],
+      "prep_time": 10,
+      "cook_time": 12,
+      "servings": 2,
+      "difficulty": "medium",
+      "category": "dinner",
+      "calories": 420,
+      "tags": [
+        "seafood",
+        "high-protein",
+        "keto"
+      ],
+      "rating": 4.8,
+      "review_count": 42
+    },
+    {
+      "id": "3",
+      "title": "Avocado Toast with Poached Egg",
+      "description": "The classic breakfast favorite with a perfectly runny egg on top.",
+      "image_url": "https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=2080",
+      "ingredients": [
+        "2 slices Sourdough bread",
+        "1 Ripe avocado",
+        "2 Fresh eggs",
+        "Red pepper flakes",
+        "Sea salt",
+        "Olive oil"
+      ],
+      "instructions": [
+        "Toast the sourdough slices until golden brown.",
+        "Mash the avocado with a pinch of salt and a squeeze of lemon.",
+        "Poach the eggs in simmering water for 3-4 minutes.",
+        "Spread avocado generously on toast.",
+        "Carefully place poached egg on top.",
+        "Garnish with red pepper flakes and a drizzle of olive oil."
+      ],
+      "prep_time": 10,
+      "cook_time": 5,
+      "servings": 2,
+      "difficulty": "medium",
+      "category": "breakfast",
+      "calories": 280,
+      "tags": [
+        "vegetarian",
+        "breakfast",
+        "quick"
+      ],
+      "rating": 4.2,
+      "review_count": 15
+    }
+  ]
+}

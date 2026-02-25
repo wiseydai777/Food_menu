@@ -1,0 +1,15 @@
+﻿Analyzing food_menu...                                          
+
+   info - Don't invoke 'print' in production code - lib\features\auth\presentation\providers\login_screen.dart:122:7 - avoid_print
+  error - Classes and mixins can only implement other classes and mixins - lib\features\recipes\data\repositories\recipe_repository_impl.dart:11:39 - implements_non_class
+warning - The method doesn't override an inherited method - lib\features\recipes\data\repositories\recipe_repository_impl.dart:21:24 - override_on_non_overriding_member
+warning - The method doesn't override an inherited method - lib\features\recipes\data\repositories\recipe_repository_impl.dart:43:18 - override_on_non_overriding_member
+warning - The method doesn't override an inherited method - lib\features\recipes\data\repositories\recipe_repository_impl.dart:58:24 - override_on_non_overriding_member
+warning - The method doesn't override an inherited method - lib\features\recipes\data\repositories\recipe_repository_impl.dart:76:24 - override_on_non_overriding_member
+warning - The method doesn't override an inherited method - lib\features\recipes\data\repositories\recipe_repository_impl.dart:95:24 - override_on_non_overriding_member
+warning - The method doesn't override an inherited method - lib\features\recipes\data\repositories\recipe_repository_impl.dart:115:16 - override_on_non_overriding_member
+  error - Target of URI doesn't exist: 'package:food_menu/features/recipes/presentation/pages/recipe_repository.dart' - lib\features\recipes\presentation\providers\recipe_providers.dart:2:8 - uri_does_not_exist
+  error - The name 'RecipeRepository' isn't a type, so it can't be used as a type argument - lib\features\recipes\presentation\providers\recipe_providers.dart:29:43 - non_type_as_type_argument
+  error - The function 'RecipeRepositoryImpl' isn't defined - lib\features\recipes\presentation\providers\recipe_providers.dart:30:10 - undefined_function
+  error - Undefined class 'RecipeRepository' - lib\features\recipes\presentation\providers\recipe_providers.dart:96:9 - undefined_class
+

@@ -1,0 +1,4 @@
+﻿Analyzing food_menu...                                          
+
+   info - Don't invoke 'print' in production code - lib\features\auth\presentation\providers\login_screen.dart:122:7 - avoid_print
+
